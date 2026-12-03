@@ -1,0 +1,4 @@
+﻿Bien_so,Shapiro_W,Shapiro_p,Do_xien_Skewness,Do_nhon_Kurtosis,Ket_luan
+Tuổi (RIDAGEYR),0.9538,8.55e-35,0.01,-1.21,"Vi phạm tính chuẩn (p < 0.001), phân bố bẹt ở hai đầu"
+Chỉ số BMI (BMXBMI),0.939,1.04e-38,1.1,1.8,"Vi phạm tính chuẩn (p < 0.001), lệch phải rõ rệt (+1.10)"
+PTA4 Tai tốt hơn (PTA4_Better),0.8738,2.47e-50,1.79,5.81,"Vi phạm tính chuẩn cực độ (p < 0.001), lệch phải đuôi dài (+1.79)"

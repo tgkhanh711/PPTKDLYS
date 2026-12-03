@@ -1,0 +1,18 @@
+﻿Ma_so_sanh,Noi_dung,Nhanh_A,Nhanh_B,Diem_trung_vi,Trung_binh,CI95_thap,CI95_cao,p_value_hai_phia,Chua_hieu_chinh_Holm,CI_chua_0,p_value_Holm,Y_nghia_sau_Holm
+A1,Hiệu số AUROC,M2A,M1,0.00031,0.00029,-0.0009,0.00151,0.59333,Không,Có,1.0,Không
+A2,Hiệu số AUROC,M2B,M1,9e-05,9e-05,-0.00117,0.00138,0.87833,Không,Có,1.0,Không
+A3,Hiệu số AUROC,M3,M1,0.00013,0.0001,-0.00075,0.00092,0.81167,Không,Có,1.0,Không
+B1,Hiệu số AUPRC,M2A,M1,-0.00013,-0.00032,-0.00469,0.00289,0.92667,Không,Có,1.0,Không
+B2,Hiệu số AUPRC,M2B,M1,-0.00042,-0.00058,-0.00531,0.00311,0.78833,Không,Có,1.0,Không
+B3,Hiệu số AUPRC,M3,M1,6e-05,4e-05,-0.00225,0.00214,0.94,Không,Có,1.0,Không
+C1,"Hiệu số độ chính xác cân bằng tại điểm tương ứng (M2A@0,50 − M1@Bayes)",M2A,M1_Bayes,0.00446,0.00444,0.00191,0.00764,0.00167,Có,Không,0.01837,Có
+C2,"Hiệu số độ chính xác cân bằng tại điểm tương ứng (M2B@0,50 − M1@Bayes)",M2B,M1_Bayes,0.00382,0.00386,0.00127,0.00701,0.01,Có,Không,0.1,Không
+C3,"Hiệu số độ chính xác cân bằng tại điểm tương ứng (M3@0,50 − M1@Bayes)",M3,M1_Bayes,0.00127,0.00128,0.0,0.00318,0.27833,Không,Có,1.0,Không
+C4,"Hiệu số độ chính xác cân bằng tại điểm tương ứng (M2A@0,50 − M1@Youden)",M2A,M1_Youden,0.01731,0.0174,-0.00382,0.04229,0.10667,Không,Có,0.96003,Không
+C5,Hiệu số độ chính xác cân bằng giữa hai ngưỡng nội bộ (M1@Youden − M1@Bayes),M1_Youden,M1_Bayes,-0.01285,-0.01296,-0.03843,0.00828,0.285,Không,Có,1.0,Không
+D1,Hiệu số Brier thô,M2A,M1,0.10744,0.10725,0.09426,0.12023,0.0,Có,Không,0.0,Có
+D2,Hiệu số Brier thô,M2B,M1,0.10746,0.1073,0.09418,0.1204,0.0,Có,Không,0.0,Có
+D3,Hiệu số Brier thô,M3,M1,0.10954,0.10938,0.09662,0.12229,0.0,Có,Không,0.0,Có
+E1,"Hiệu số lợi ích ròng @0,15",M2A,M1,-0.04817,-0.04794,-0.05718,-0.03766,0.0,Có,Không,0.0,Có
+E2,"Hiệu số lợi ích ròng @0,15",M2B,M1,-0.04748,-0.04733,-0.05663,-0.03697,0.0,Có,Không,0.0,Có
+E3,"Hiệu số lợi ích ròng @0,15",M3,M1,-0.04982,-0.04958,-0.05917,-0.03903,0.0,Có,Không,0.0,Có

@@ -1,0 +1,11 @@
+# Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
+title: "Ảnh hưởng của kỹ thuật cân bằng dữ liệu đến mô hình hồi quy logistic trong dự đoán suy giảm thính lực"
+milestone: M4            # mốc đang làm: M1, M2, M3, M4
+members:                 # mã nội bộ do nhóm đặt
+  - id: TV1
+    github: ""
+  - id: TV2
+    github: ""
+chapters: [3]            # chương giáo trình liên quan
+data_type: open          # synthetic | open | restricted
+sharing: public         # private | public

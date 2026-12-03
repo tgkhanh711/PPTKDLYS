@@ -1,0 +1,126 @@
+{
+  "tuan_bao_cao": "Tổng hợp tuần 12",
+  "luu_do": {
+    "demo": 9971,
+    "bmx": 9544,
+    "aux": 4582,
+    "loai_tru": 300,
+    "mau_sach": 4282,
+    "chi_tiet_loai_tru": {
+      "1_Thieu_he_thong_toan_bo_8_tan_so (8 NaN)": 247,
+      "2_Khong_the_do_toan_bo_2_tai (8 ma 888 - CNO)": 20,
+      "5_Thieu_he_thong_mot_phan (Partial NaN)": 20,
+      "6_Hon_hop_NaN_888_666 (Mixed Missingness)": 6,
+      "4_Chi_co_ma_888_Mot_phan_tan_so (Partial CNO)": 4,
+      "3_Chi_co_ma_666_Vuot_nguong_may_do (NR)": 3
+    }
+  },
+  "chi_so_chu_dao": [
+    {
+      "Chi_so": "AUROC M1 trên 856 ca",
+      "Gia_tri": "0.8449",
+      "CI95": "[0.8060; 0.8837]",
+      "Nguon": "Code_tuan_10"
+    },
+    {
+      "Chi_so": "AUROC M2A trên 856 ca",
+      "Gia_tri": "0.8451",
+      "CI95": "[0.8064; 0.8839]",
+      "Nguon": "Code_tuan_10"
+    },
+    {
+      "Chi_so": "ΔAUROC (M2A − M1), 1.200 vòng",
+      "Gia_tri": "+0.00031",
+      "CI95": "[-0.00090; +0.00151]",
+      "Nguon": "Code_tuan_11"
+    },
+    {
+      "Chi_so": "Độ nhạy M1 @ Bayes",
+      "Gia_tri": "87.32%",
+      "CI95": "[77.63%; 93.19%]",
+      "Nguon": "Code_tuan_10"
+    },
+    {
+      "Chi_so": "Điểm Brier M1",
+      "Gia_tri": "0.0659",
+      "CI95": "[0.0619; 0.0696]",
+      "Nguon": "Code_tuan_10/11"
+    },
+    {
+      "Chi_so": "Điểm Brier M2A thô",
+      "Gia_tri": "0.1736",
+      "CI95": "—",
+      "Nguon": "Code_tuan_10"
+    },
+    {
+      "Chi_so": "Điểm Brier M2A sau trừ +2,3960",
+      "Gia_tri": "0.0658",
+      "CI95": "—",
+      "Nguon": "Code_tuan_10"
+    },
+    {
+      "Chi_so": "Lợi ích ròng M1 @ 0,0835",
+      "Gia_tri": "+0.0483",
+      "CI95": "—",
+      "Nguon": "Code_tuan_10"
+    },
+    {
+      "Chi_so": "Lợi ích ròng M3 thô @ 0,15",
+      "Gia_tri": "-0.0192",
+      "CI95": "—",
+      "Nguon": "Code_tuan_10"
+    },
+    {
+      "Chi_so": "Số hiệu số cặp có CI chứa 0",
+      "Gia_tri": "9/17",
+      "CI95": "—",
+      "Nguon": "Code_tuan_11"
+    },
+    {
+      "Chi_so": "Số hiệu số còn ý nghĩa sau Holm",
+      "Gia_tri": "7/17",
+      "CI95": "—",
+      "Nguon": "Code_tuan_11"
+    },
+    {
+      "Chi_so": "AUROC nhánh trường hợp đầy đủ (M1)",
+      "Gia_tri": "0.8446",
+      "CI95": "—",
+      "Nguon": "Code_tuan_11"
+    },
+    {
+      "Chi_so": "AUROC tại ngưỡng bệnh 20 dB",
+      "Gia_tri": "0.8644",
+      "CI95": "—",
+      "Nguon": "Code_tuan_11"
+    },
+    {
+      "Chi_so": "AUROC tại ngưỡng bệnh 30 dB",
+      "Gia_tri": "0.8120",
+      "CI95": "—",
+      "Nguon": "Code_tuan_11"
+    },
+    {
+      "Chi_so": "EPV (286 biến cố / 3 biến)",
+      "Gia_tri": "95.33",
+      "CI95": "—",
+      "Nguon": "Code_tuan_9"
+    },
+    {
+      "Chi_so": "VIF lớn nhất",
+      "Gia_tri": "1.0156",
+      "CI95": "—",
+      "Nguon": "Code_tuan_9"
+    }
+  ],
+  "hinh": [
+    "Hinh_1_Luu_do_nguoi_tham_gia.png",
+    "Hinh_2_Duong_cong_ROC.png",
+    "Hinh_3_Hieu_chuan_truoc_sau.png",
+    "Hinh_4_Duong_cong_quyet_dinh.png",
+    "Hinh_5_Phan_bo_tai_lay_mau.png",
+    "Hinh_6_Forest_17_hieu_so.png",
+    "Hinh_7_He_so_OR.png",
+    "Hinh_8_Phan_nhom.png"
+  ]
+}

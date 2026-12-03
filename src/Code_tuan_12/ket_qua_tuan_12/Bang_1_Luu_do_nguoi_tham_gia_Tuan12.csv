@@ -1,0 +1,13 @@
+﻿Buoc,Noi_dung,So_ca
+1,Người tham gia NHANES 2015–2016 có dữ liệu nhân khẩu,9971
+2,Có dữ liệu nhân trắc (BMX_I),9544
+3,20–69 tuổi và hoàn thành đo thính lực thuần âm tại MEC (AUX_I),4582
+4,Loại trừ — 1_Thieu_he_thong_toan_bo_8_tan_so (8 NaN),-247
+4,Loại trừ — 2_Khong_the_do_toan_bo_2_tai (8 ma 888 - CNO),-20
+4,Loại trừ — 5_Thieu_he_thong_mot_phan (Partial NaN),-20
+4,Loại trừ — 6_Hon_hop_NaN_888_666 (Mixed Missingness),-6
+4,Loại trừ — 4_Chi_co_ma_888_Mot_phan_tan_so (Partial CNO),-4
+4,Loại trừ — 3_Chi_co_ma_666_Vuot_nguong_may_do (NR),-3
+5,Mẫu phân tích khóa sổ (đủ 8/8 ngưỡng nghe),4282
+6,Tập huấn luyện (80%),3426
+7,Tập kiểm tra độc lập (20%),856

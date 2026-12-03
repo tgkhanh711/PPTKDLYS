@@ -1,0 +1,14 @@
+.venv
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.key
+*.pem
+data/raw/*
+!data/raw/.gitkeep
+export/
+
+# Báo cáo Word nội bộ, không đưa lên kho công khai
+reports/Bao_cao_cong_viec_tuan_12.docx

@@ -1,0 +1,5 @@
+﻿Dac_trung,Toan_mau_N4282,Nhom_Binh_thuong_Y0,Nhom_Khiem_thinh_Y1,Kiem_dinh_thong_ke,Gia_tri_p,Y_nghia_lam_sang
+Tuổi (năm),44.36 ± 14.23 (Med=44.0),43.03 ± 13.85 (Med=43.0),58.92 ± 9.43 (Med=61.0),"t = 29.11, U = 1151047",2.69e-110,Yếu tố phân biệt mạnh nhất (p < 1e-100)
+"Giới tính Nam, n (%)",2049 (47.85%),1817 (46.29%),232 (64.99%),"Chi2 = 45.82, OR = 2.15",1.29e-11,Nam giới rủi ro cao gấp 2.15 lần nữ giới
+Chỉ số BMI (kg/m²),29.75 ± 7.31 (Med=28.6),29.68 ± 7.32 (Med=28.5),30.58 ± 7.09 (Med=29.1),"t = 2.28, U = 748443",0.0231 (p_U=0.0059),Nhóm bệnh vượt ngưỡng béo phì 30 kg/m²
+PTA4 Tai tốt hơn (dB HL),11.04 ± 9.97 (Med=8.75),8.87 ± 6.55 (Med=7.50),34.87 ± 10.01 (Med=31.25),"t = 48.15, U = 1401225",7.63e-165,Phân tách rõ rệt tại ngưỡng 25.0 dB HL của WHO

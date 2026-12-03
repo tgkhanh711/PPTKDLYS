@@ -1,0 +1,4 @@
+﻿Phuong_an_dinh_nghia,Co_mau_N,So_ca_Y0,So_ca_Y1,Ty_le_Y1_pct,Ty_so_IR,PTA4_Mean_dB,PTA4_SD_dB,PTA4_Median_dB
+"1. Chuan WHO Tai tot hon (PTA4_Better > 25 dB, AUXU1K1) [CHINH THUC]",4282,3925,357,8.34,10.99,11.04,9.97,8.75
+"2. Hop nhat trung binh 1000 Hz (AUXU1K_Mean12, PTA4_Better > 25 dB)",4282,3923,359,8.38,10.93,10.99,9.97,8.75
+3. Tai nghe kem hon (PTA4_Worse > 25 dB - Bao gom khiem thinh 1 ben),4282,3600,682,15.93,5.28,15.73,12.77,12.5

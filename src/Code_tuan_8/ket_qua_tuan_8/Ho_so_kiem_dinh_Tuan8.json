@@ -1,0 +1,217 @@
+{
+  "tuan_bao_cao": "Báo cáo tiến độ tuần 8 (nội dung cân bằng dữ liệu và chuẩn hóa chống rò rỉ)",
+  "hat_giong_ngau_nhien": 20261016,
+  "kiem_toan_dau_vao": {
+    "n_huan_luyen": 3426,
+    "n_huan_luyen_khong_benh": 3140,
+    "n_huan_luyen_co_benh": 286,
+    "ty_le_co_benh_huan_luyen_phan_tram": 8.3479,
+    "ty_so_mat_can_bang_huan_luyen": 10.979,
+    "so_ca_khuyet_chi_so_khoi_huan_luyen": 19,
+    "n_kiem_tra": 856,
+    "n_kiem_tra_khong_benh": 785,
+    "n_kiem_tra_co_benh": 71,
+    "ty_le_co_benh_kiem_tra_phan_tram": 8.2944,
+    "ty_so_mat_can_bang_kiem_tra": 11.0563,
+    "so_ca_khuyet_chi_so_khoi_kiem_tra": 4
+  },
+  "kiem_dinh_co_che_khuyet_huan_luyen": {
+    "tuoi_trung_binh_nhom_khuyet": 52.95,
+    "tuoi_trung_binh_nhom_day_du": 44.39,
+    "p_mann_whitney_tuoi": 0.0085,
+    "p_mann_whitney_nguong_nghe": 0.0046,
+    "p_fisher_gioi_tinh": 0.8186,
+    "p_fisher_nhan_benh": 0.0171,
+    "so_ca_co_benh_trong_19_ca_khuyet": 5
+  },
+  "tham_so_dien_khuyet_va_chuan_hoa_tu_tap_huan_luyen": {
+    "trung_vi_chi_so_khoi_co_the_huan_luyen": 28.7,
+    "trung_binh_chi_so_khoi_quan_sat_huan_luyen": 29.873,
+    "do_lech_phan_phoi_chi_so_khoi": 1.1309,
+    "tuoi_trung_binh_huan_luyen": 44.436369,
+    "tuoi_do_lech_chuan_huan_luyen": 14.126241,
+    "tuoi_do_lech_chuan_mau_huan_luyen": 14.128303,
+    "chi_so_khoi_trung_binh_sau_dien_khuyet": 29.866492,
+    "chi_so_khoi_do_lech_chuan_sau_dien_khuyet": 7.280651,
+    "chi_so_khoi_do_lech_chuan_mau_sau_dien_khuyet": 7.281714,
+    "kiem_tra_z_tuoi_trung_binh_tap_kiem_tra": -0.02874,
+    "kiem_tra_z_tuoi_do_lech_chuan_tap_kiem_tra": 1.036237,
+    "kiem_tra_z_chi_so_khoi_trung_binh_tap_kiem_tra": -0.082413,
+    "kiem_tra_z_chi_so_khoi_do_lech_chuan_tap_kiem_tra": 1.000362
+  },
+  "sinh_mau_tong_hop_nam_lang_gieng": {
+    "so_lang_gieng_k": 5,
+    "so_mau_goc_lop_co_benh": 286,
+    "so_mau_nhan_tao_sinh_moi": 2854,
+    "tong_co_mau_sau_can_bang": 6280,
+    "tuoi_goc_trung_binh": 58.68,
+    "tuoi_goc_do_lech_chuan": 9.71,
+    "tuoi_goc_trung_vi": 61.0,
+    "tuoi_goc_khoang_tu_phan_vi": 10.0,
+    "tuoi_nhan_tao_trung_binh": 59.05,
+    "tuoi_nhan_tao_do_lech_chuan": 9.22,
+    "tuoi_nhan_tao_trung_vi": 61.62,
+    "tuoi_nhan_tao_khoang_tu_phan_vi": 8.86,
+    "tuoi_mien_gia_tri_nhan_tao": [
+      22.22,
+      69.0
+    ],
+    "tuoi_do_chenh_lech_trung_binh_chuan_hoa": 0.0394,
+    "tuoi_ty_so_do_lech_chuan": 0.9501,
+    "tuoi_ks_stat": 0.0505,
+    "tuoi_ks_p": 0.5026,
+    "chi_so_khoi_goc_trung_binh": 30.84,
+    "chi_so_khoi_goc_do_lech_chuan": 7.13,
+    "chi_so_khoi_goc_trung_vi": 29.45,
+    "chi_so_khoi_goc_khoang_tu_phan_vi": 8.4,
+    "chi_so_khoi_nhan_tao_trung_binh": 30.89,
+    "chi_so_khoi_nhan_tao_do_lech_chuan": 6.81,
+    "chi_so_khoi_nhan_tao_trung_vi": 29.96,
+    "chi_so_khoi_nhan_tao_khoang_tu_phan_vi": 8.41,
+    "chi_so_khoi_mien_gia_tri_nhan_tao": [
+      15.79,
+      57.4
+    ],
+    "chi_so_khoi_do_chenh_lech_trung_binh_chuan_hoa": 0.0069,
+    "chi_so_khoi_ty_so_do_lech_chuan": 0.9555,
+    "chi_so_khoi_ks_stat": 0.0295,
+    "chi_so_khoi_ks_p": 0.972,
+    "so_diem_gioi_tinh_lai_noi_suy": 36,
+    "ty_le_gioi_tinh_lai_noi_suy_phan_tram": 1.26,
+    "so_diem_nu_thuan_noi_suy": 964,
+    "so_diem_nam_thuan_noi_suy": 1854,
+    "ty_le_nam_goc_lop_co_benh_phan_tram": 65.03,
+    "ty_le_nam_bao_toan_phan_loai_phan_tram": 66.22,
+    "khoang_cach_euclid_trung_vi_toi_diem_thuc": 0.0371,
+    "khoang_cach_euclid_q25_toi_diem_thuc": 0.0177,
+    "khoang_cach_euclid_q75_toi_diem_thuc": 0.0717,
+    "khoang_cach_euclid_max_toi_diem_thuc": 0.7392,
+    "khoang_cach_lang_gieng_thuc_trung_vi": 0.0961
+  },
+  "trong_so_lop_nghich_dao_tan_suat": {
+    "w0_khong_benh": 0.545541,
+    "w1_co_benh": 5.98951,
+    "ty_so_w1_chia_w0": 10.979021,
+    "tong_trong_so_lop_0": 1713.0,
+    "tong_trong_so_lop_1": 1713.0,
+    "co_mau_hieu_dung_kish": 1048.5,
+    "ty_le_co_mau_hieu_dung_phan_tram": 30.6,
+    "do_dich_he_so_chan_ly_thuyet_log_odds": 2.395986,
+    "nguong_quyet_dinh_bayes_tuong_duong": 0.083479
+  },
+  "nhanh_truong_hop_day_du": {
+    "n_huan_luyen_day_du": 3407,
+    "n_huan_luyen_day_du_khong_benh": 3126,
+    "n_huan_luyen_day_du_co_benh": 281,
+    "n_kiem_tra_day_du": 852,
+    "n_kiem_tra_day_du_khong_benh": 781,
+    "n_kiem_tra_day_du_co_benh": 71
+  },
+  "do_nhay_tham_so_k": [
+    {
+      "So_lang_gieng_k": 3,
+      "Tuoi_trung_binh_nhan_tao": 59.035,
+      "Tuoi_do_lech_chuan_nhan_tao": 9.176,
+      "Ty_so_bao_toan_do_lech_chuan_Tuoi": 0.9453,
+      "Chi_so_khoi_trung_binh_nhan_tao": 30.854,
+      "Chi_so_khoi_do_lech_chuan_nhan_tao": 6.818,
+      "Ty_so_bao_toan_do_lech_chuan_Chi_so_khoi": 0.9561,
+      "Ty_le_gioi_tinh_lai_noi_suy_phan_tram": 0.95,
+      "Ty_le_nam_bao_toan_phan_loai_phan_tram": 66.05,
+      "Khoang_cach_lang_gieng_trung_vi": 0.0323
+    },
+    {
+      "So_lang_gieng_k": 5,
+      "Tuoi_trung_binh_nhan_tao": 59.051,
+      "Tuoi_do_lech_chuan_nhan_tao": 9.223,
+      "Ty_so_bao_toan_do_lech_chuan_Tuoi": 0.9501,
+      "Chi_so_khoi_trung_binh_nhan_tao": 30.888,
+      "Chi_so_khoi_do_lech_chuan_nhan_tao": 6.813,
+      "Ty_so_bao_toan_do_lech_chuan_Chi_so_khoi": 0.9555,
+      "Ty_le_gioi_tinh_lai_noi_suy_phan_tram": 1.26,
+      "Ty_le_nam_bao_toan_phan_loai_phan_tram": 66.22,
+      "Khoang_cach_lang_gieng_trung_vi": 0.0371
+    },
+    {
+      "So_lang_gieng_k": 7,
+      "Tuoi_trung_binh_nhan_tao": 59.12,
+      "Tuoi_do_lech_chuan_nhan_tao": 9.097,
+      "Ty_so_bao_toan_do_lech_chuan_Tuoi": 0.9372,
+      "Chi_so_khoi_trung_binh_nhan_tao": 30.87,
+      "Chi_so_khoi_do_lech_chuan_nhan_tao": 6.704,
+      "Ty_so_bao_toan_do_lech_chuan_Chi_so_khoi": 0.9401,
+      "Ty_le_gioi_tinh_lai_noi_suy_phan_tram": 1.75,
+      "Ty_le_nam_bao_toan_phan_loai_phan_tram": 66.22,
+      "Khoang_cach_lang_gieng_trung_vi": 0.0419
+    },
+    {
+      "So_lang_gieng_k": 10,
+      "Tuoi_trung_binh_nhan_tao": 59.242,
+      "Tuoi_do_lech_chuan_nhan_tao": 8.979,
+      "Ty_so_bao_toan_do_lech_chuan_Tuoi": 0.925,
+      "Chi_so_khoi_trung_binh_nhan_tao": 30.838,
+      "Chi_so_khoi_do_lech_chuan_nhan_tao": 6.679,
+      "Ty_so_bao_toan_do_lech_chuan_Chi_so_khoi": 0.9366,
+      "Ty_le_gioi_tinh_lai_noi_suy_phan_tram": 2.56,
+      "Ty_le_nam_bao_toan_phan_loai_phan_tram": 66.61,
+      "Khoang_cach_lang_gieng_trung_vi": 0.0474
+    }
+  ],
+  "phan_bo_nam_khoi_kiem_chung_cheo": [
+    {
+      "Khoi_kiem_chung": "Khối 1",
+      "Tong_so_ca": 686,
+      "So_ca_khong_benh": 628,
+      "So_ca_suy_giam_thinh_luc": 58,
+      "Ty_le_co_benh_phan_tram": 8.45,
+      "Ty_so_mat_can_bang": 10.83
+    },
+    {
+      "Khoi_kiem_chung": "Khối 2",
+      "Tong_so_ca": 685,
+      "So_ca_khong_benh": 628,
+      "So_ca_suy_giam_thinh_luc": 57,
+      "Ty_le_co_benh_phan_tram": 8.32,
+      "Ty_so_mat_can_bang": 11.02
+    },
+    {
+      "Khoi_kiem_chung": "Khối 3",
+      "Tong_so_ca": 685,
+      "So_ca_khong_benh": 628,
+      "So_ca_suy_giam_thinh_luc": 57,
+      "Ty_le_co_benh_phan_tram": 8.32,
+      "Ty_so_mat_can_bang": 11.02
+    },
+    {
+      "Khoi_kiem_chung": "Khối 4",
+      "Tong_so_ca": 685,
+      "So_ca_khong_benh": 628,
+      "So_ca_suy_giam_thinh_luc": 57,
+      "Ty_le_co_benh_phan_tram": 8.32,
+      "Ty_so_mat_can_bang": 11.02
+    },
+    {
+      "Khoi_kiem_chung": "Khối 5",
+      "Tong_so_ca": 685,
+      "So_ca_khong_benh": 628,
+      "So_ca_suy_giam_thinh_luc": 57,
+      "Ty_le_co_benh_phan_tram": 8.32,
+      "Ty_so_mat_can_bang": 11.02
+    }
+  ],
+  "ma_bam_sha256_dau_ra": {
+    "train_chuan_hoa_goc_tuan8.csv": "e4208e43e6fc39903356494dbb406b66e7283c6b910308c1d025d6c67d7efd38",
+    "train_chuan_hoa_goc_tuan8.xlsx": "42c50bd3f0bd8b43d1bfdc9a0699b7178ee9da33edf5891ed23a6095ed75789c",
+    "train_can_bang_tong_hop_tuan8.csv": "395adc2cd5a4af7e1e15c9e58817850b290552b542e6cca391055e23ad5ae841",
+    "train_can_bang_tong_hop_tuan8.xlsx": "74e556a361968139302849bf21902bc288bc018fa19fa7c10026468cb33121ca",
+    "train_can_bang_bao_toan_gioi_tinh_tuan8.csv": "c270bb4d5b52681ccdf8a447eb6ba7d3397b47a86812dbdfdb00ea591a124680",
+    "train_can_bang_bao_toan_gioi_tinh_tuan8.xlsx": "e29643c318ae851ce0f41a4724ae43dfbe414dcece6992685de2633bdab8350b",
+    "test_chuan_hoa_dong_bang_tuan8.csv": "709d5f9a1cbef99c9ea1fd1e3f30fa7a3286abe0594cd5647bf3342aa8475526",
+    "test_chuan_hoa_dong_bang_tuan8.xlsx": "a6f321a0f4c2c04f91658879e331d9448101f66d26c0133ba80fe483e7a0d61b",
+    "train_truong_hop_day_du_tuan8.csv": "caf2418c1f38a27317b887b7523a17f618fd81c825813127fedb6bb447427616",
+    "train_truong_hop_day_du_tuan8.xlsx": "4acbe905035df08d6ee8413b5812839e7f6cbc64e0ec395934574340d8ec037c",
+    "test_truong_hop_day_du_tuan8.csv": "773654161f2e95a9128bbc122e5f95e72fc6ea3175e059d896c919bb2cb06875",
+    "test_truong_hop_day_du_tuan8.xlsx": "cce43edf5974782b8de36417a8f8173034996c2e2d2ffa2c065ca00696310228",
+    "Tong_hop_bang_bieu_Tuan8.xlsx": "bde1f9c376874e201cbd51b014e4bcaceca9ab331838d7309c257cf727a0e059"
+  }
+}

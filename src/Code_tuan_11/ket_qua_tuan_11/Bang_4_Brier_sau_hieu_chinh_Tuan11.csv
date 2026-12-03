@@ -1,0 +1,4 @@
+﻿So_sanh,Diem_trung_vi,CI95_thap,CI95_cao,p_value
+Brier sau hiệu chỉnh M2A − Brier M1,-5.5e-05,-0.000175,6.4e-05,0.405
+Brier sau hiệu chỉnh M2B − Brier M1,9e-06,-0.00013,0.00015,0.8767
+Brier sau hiệu chỉnh M3 − Brier M1,-7.2e-05,-0.000315,0.000174,0.545

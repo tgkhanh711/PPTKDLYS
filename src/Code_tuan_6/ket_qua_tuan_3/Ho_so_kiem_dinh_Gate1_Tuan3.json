@@ -1,0 +1,26 @@
+{
+  "thong_tin_chung": {
+    "hoc_phan": "ET3168 - Phương pháp Thống kê Dữ liệu Y sinh",
+    "nhom_thuc_hien": "Nhom 2 (Dang Thanh Huyen, To Gia Khanh)",
+    "giai_doan": "Tuan 3 - Tien xu ly du lieu va Tao nhan muc tieu PTA4",
+    "trang_thai_nghiem_thu": "GATE 1 PASSED (Xac thuc toan ven 100%)"
+  },
+  "so_lieu_kiem_toan": {
+    "n_kham_buong_am_mec": 4582,
+    "n_loai_tru_consort": 300,
+    "n_mau_sach_cuoi_cung": 4282,
+    "so_o_loi_so_thuc_da_khu": 5812,
+    "so_ca_y0_binh_thuong": 3925,
+    "so_ca_y1_suy_giam": 357,
+    "ty_le_y1_pct": 8.34,
+    "ty_so_mat_can_bang_ir": 10.99,
+    "so_ca_khuyet_bmi_bao_ve": 23,
+    "cohen_kappa_do_lap": 0.9878
+  },
+  "kiem_toan_sha256": {
+    "AUX_I.xlsx": "8e4332a8309637ea8fbd830c9e38123a46ff0d0471e3d0d60aa66c637bd63820",
+    "DEMO_I.xlsx": "7695efaee806edbcfeb2f661a11a2bf4f44e8fd82d62eb09fa55084a28e4411f",
+    "BMX_I.xlsx": "0418a5920677e4d0f6cfa3e0ed8df3f372a3c9d64eb8928381c3ae14f4a38c2e",
+    "Mau_NHANES_2015_2016_PTA4_Tuan3_Locked.csv": "c9a9b69df9afb50e134748a77878797cf3d31afe904b352985130a8442345fa7"
+  }
+}

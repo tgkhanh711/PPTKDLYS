@@ -1,0 +1,5 @@
+﻿Ma,So_sanh_lech_nguong,Diem_trung_vi,CI95_thap,CI95_cao,Canh_bao
+S1,"M2A@0,50 − M1@0,50",0.29837,0.25427,0.33744,"KHÔNG dùng để kết luận: M1@0,50 có độ nhạy 0,00% nên hiệu số bị thổi phồng"
+S2,"M2B@0,50 − M1@0,50",0.2978,0.25357,0.33676,"KHÔNG dùng để kết luận: M1@0,50 có độ nhạy 0,00% nên hiệu số bị thổi phồng"
+S3,"M3@0,50 − M1@0,50",0.29518,0.25112,0.33425,"KHÔNG dùng để kết luận: M1@0,50 có độ nhạy 0,00% nên hiệu số bị thổi phồng"
+S4,"M1@Bayes − M1@0,50",0.29389,0.24982,0.33299,"KHÔNG dùng để kết luận: M1@0,50 có độ nhạy 0,00% nên hiệu số bị thổi phồng"

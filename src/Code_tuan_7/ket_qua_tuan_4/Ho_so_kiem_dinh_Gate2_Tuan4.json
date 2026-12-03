@@ -1,0 +1,27 @@
+{
+  "thong_tin_chung": {
+    "hoc_phan": "ET3168 - Phương pháp Thống kê Dữ liệu Y sinh",
+    "nhom_thuc_hien": "Nhom 2 (Dang Thanh Huyen, To Gia Khanh)",
+    "giai_doan": "Tuan 4 - EDA, Kiem dinh gia thuyet, VIF & Giao thuc Train/Test",
+    "trang_thai_nghiem_thu": "GATE 2 PASSED (Dat chuan 5/5 tieu chi)"
+  },
+  "so_lieu_nghiem_thu": {
+    "n_tong_mau_gate1": 4282,
+    "ty_le_hien_mac_y1_pct": 8.34,
+    "ty_so_mat_can_bang_ir": 10.99,
+    "kiem_dinh_welch_t_tuoi": 29.11,
+    "kiem_dinh_welch_t_bmi": 2.28,
+    "kiem_dinh_chi2_gioi_tinh": 45.82,
+    "crude_odds_ratio_nam_gioi": 2.15,
+    "vif_max": 1.0157,
+    "seed_ngau_nhien": 20261016,
+    "n_train_80pct": 3426,
+    "n_test_20pct": 856,
+    "train_test_prevalence_diff_pct": 0.0535
+  },
+  "kiem_toan_sha256": {
+    "Mau_NHANES_2015_2016_PTA4_Tuan3_Locked.xlsx": "8025761a70829f87fee3f3b3c268c97bfcc789cb22743a0b042393faac82a496",
+    "train_data_tuan4.csv": "04b691e974647e90d72bb68af0bcd40468632bc8a877d4b87f507f1dcc21fc66",
+    "test_data_tuan4.csv": "a2ea19c24175053378b344c07facb9e6cf1c6dc280d3d9996ab5da27d9d446a6"
+  }
+}

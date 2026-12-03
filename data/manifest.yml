@@ -1,0 +1,25 @@
+datasets:
+  - file: data/processed/nhanes_cohort.csv
+    source: "CDC/NCHS, National Health and Nutrition Examination Survey 2015-2016, tệp DEMO_I, BMX_I, AUX_I tải từ wwwn.cdc.gov/Nchs/Nhanes"
+    license: "Public domain (dữ liệu liên bang Hoa Kỳ, không hạn chế tái phân phối)"
+    redistributable: true
+    synthetic: false
+    n_rows: 4282
+    n_columns: 7
+    notes: "Đã loại toàn bộ định danh trực tiếp; chỉ giữ SEQN vốn đã công khai trong tệp gốc CDC."
+  - file: data/processed/model_metrics.csv
+    source: "Sinh bởi src/Code_tuan_10/Code_tuan_10.py trên 856 ca kiểm tra độc lập"
+    license: "MIT (mã nguồn của nhóm)"
+    redistributable: true
+    synthetic: false
+    n_rows: 4
+    n_columns: 7
+    notes: "Kết quả chạy thật, không nội suy; trùng khớp với Ho_so_kiem_dinh_Tuan10.json."
+  - file: data/processed/pairwise_contrasts.csv
+    source: "Sinh bởi src/Code_tuan_11/Code_tuan_11.py, 1200 vòng tái lấy mẫu phân tầng"
+    license: "MIT (mã nguồn của nhóm)"
+    redistributable: true
+    synthetic: false
+    n_rows: 17
+    n_columns: 7
+    notes: "17 phép so sánh cặp đã tiền định trong SAP; p hiệu chỉnh Holm."

@@ -1,0 +1,36 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python run.py setup
+      - run: python run.py test
+      - name: Kiểm tra dự án
+        # Chỉ repo mẫu (còn trường trống) được phép lỗi ở bước này; repo nhóm bị chặn như thường.
+        continue-on-error: ${{ github.repository == 'fossbk-spec/bsds-project-template' }}
+        run: python run.py check
+  cross-platform:
+    # Chỉ chạy ở repo mẫu để không tốn phút Actions của repo nhóm.
+    if: github.repository == 'fossbk-spec/bsds-project-template'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python run.py setup
+      - run: python run.py test

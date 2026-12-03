@@ -1,0 +1,5 @@
+﻿Ma,Ten,Du_lieu_huan_luyen,Trong_so,Prior_huan_luyen,Nguong_mac_dinh,Nguong_hop_le_ly_thuyet,Vai_tro
+M1,Đối chứng gốc,3.426 ca thực,"1,0 cho mọi ca",0.083479,0.5,0.083479,Mốc so sánh; giữ nguyên xác suất tiên nghiệm thực tế
+M2A,Nội suy liên tục k = 5,6.280 ca (3.426 thực + 2.854 nội suy),"1,0 cho mọi ca",0.5,0.5,0.5,Can thiệp cấp dữ liệu; sinh 36 điểm giới tính lai
+M2B,Nội suy bảo toàn giới tính k = 5,6.280 ca (3.426 thực + 2.854 nội suy),"1,0 cho mọi ca",0.5,0.5,0.5,"Can thiệp cấp dữ liệu, giữ miền nhị phân {0; 1}"
+M3,Trọng số lớp nghịch đảo tần suất,3.426 ca thực,w0 = 0.545541; w1 = 5.989510,0.083479,0.5,0.083479,"Can thiệp cấp hàm mục tiêu; cỡ mẫu hiệu dụng 1.048,5"

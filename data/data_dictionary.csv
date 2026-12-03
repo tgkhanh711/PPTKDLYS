@@ -1,0 +1,22 @@
+file,column,description,type,unit,valid_range
+data/processed/nhanes_cohort.csv,SEQN,Mã người tham gia NHANES 2015-2016 (đã công bố công khai),integer,mã,62161-83731
+data/processed/nhanes_cohort.csv,RIDAGEYR,Tuổi tại thời điểm phỏng vấn,integer,năm,20-69
+data/processed/nhanes_cohort.csv,Male,Giới tính nam (1 = nam; 0 = nữ),integer,nhị phân,0-1
+data/processed/nhanes_cohort.csv,BMXBMI,Chỉ số khối cơ thể đo tại Trung tâm khám lưu động,float,kg/m2,12.1-69.9 (23 giá trị thiếu)
+data/processed/nhanes_cohort.csv,PTA4_Better,Trung bình ngưỡng nghe 4 tần số 500-1000-2000-4000 Hz của tai tốt hơn,float,dB HL,-10.0-120.0
+data/processed/nhanes_cohort.csv,Y,Nhãn suy giảm thính lực (1 = PTA4 tai tốt hơn từ 25 dB HL trở lên),integer,nhị phân,0-1
+data/processed/nhanes_cohort.csv,split,Tập dữ liệu chứa bản ghi (chia 80/20 theo SEQN, hạt giống 20261016),string,nhóm,train hoặc test
+data/processed/model_metrics.csv,model,Mã nhánh mô hình hồi quy logistic,string,mã,M1 hoặc M2A hoặc M2B hoặc M3
+data/processed/model_metrics.csv,n_eval,Số ca trong tập kiểm tra độc lập dùng để tính chỉ số,integer,ca,856
+data/processed/model_metrics.csv,auroc,Diện tích dưới đường cong ROC (điểm ước lượng),float,tỷ lệ,0.0-1.0
+data/processed/model_metrics.csv,auroc_ci_low,Giới hạn dưới khoảng tin cậy 95% của AUROC theo DeLong,float,tỷ lệ,0.0-1.0
+data/processed/model_metrics.csv,auroc_ci_high,Giới hạn trên khoảng tin cậy 95% của AUROC theo DeLong,float,tỷ lệ,0.0-1.0
+data/processed/model_metrics.csv,auprc,Diện tích dưới đường cong precision-recall,float,tỷ lệ,0.0-1.0
+data/processed/model_metrics.csv,brier,Điểm Brier tính trên xác suất thô (chưa trừ độ dịch tiên nghiệm),float,điểm,0.0-1.0
+data/processed/pairwise_contrasts.csv,contrast_id,Mã phép so sánh cặp đã tiền định (A1-A3, B1-B3, C1-C5, D1-D3, E1-E3),string,mã,A1-E3
+data/processed/pairwise_contrasts.csv,label,Nội dung hiệu số được so sánh,string,mô tả,không áp dụng
+data/processed/pairwise_contrasts.csv,median,Trung vị hiệu số trên 1200 vòng tái lấy mẫu phân tầng,float,theo đơn vị của chỉ số,-0.06 đến 0.13
+data/processed/pairwise_contrasts.csv,ci_low,Giới hạn dưới khoảng tin cậy 95% percentile của hiệu số,float,theo đơn vị của chỉ số,-0.06 đến 0.13
+data/processed/pairwise_contrasts.csv,ci_high,Giới hạn trên khoảng tin cậy 95% percentile của hiệu số,float,theo đơn vị của chỉ số,-0.06 đến 0.13
+data/processed/pairwise_contrasts.csv,p_holm,Giá trị p hiệu chỉnh Holm cho 17 phép so sánh,float,xác suất,0.0-1.0
+data/processed/pairwise_contrasts.csv,significant,Kết luận còn ý nghĩa thống kê sau hiệu chỉnh Holm,string,nhị phân,Có hoặc Không

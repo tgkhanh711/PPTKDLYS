@@ -1,0 +1,16 @@
+claim_id,claim,evidence_path,effect_or_ci_or_level,p_value,author,reviewer
+K01,"Tỷ lệ suy giảm thính lực trong mẫu phân tích là 8,34% (357 trên 4.282 ca)",data/processed/nhanes_cohort.csv,"357/4.282 = 8,34%","",Đặng Thanh Huyền,Tô Gia Khánh
+K02,"Mẫu sạch còn 4.282 ca sau khi loại 300 ca không đo đủ 8 ngưỡng nghe",docs/02_DATA_AUDIT_TEMPLATE.md,"300 ca bị loại theo 6 lý do","",Tô Gia Khánh,Đặng Thanh Huyền
+K03,"Cỡ mẫu đủ lớn cho ba biến dự báo: EPV = 95,33",docs/05_STATISTICAL_ANALYSIS_PLAN.md,"286 ca bệnh / 3 biến","",Đặng Thanh Huyền,Tô Gia Khánh
+K04,"Không có đa cộng tuyến: VIF lớn nhất 1,0156",docs/05_STATISTICAL_ANALYSIS_PLAN.md,"VIF 1,0089 / 1,0067 / 1,0156","",Tô Gia Khánh,Đặng Thanh Huyền
+K05,"AUROC của mô hình đối chứng M1 trên 856 ca kiểm tra là 0,8449",data/processed/model_metrics.csv,"KTC 95% DeLong 0,8060 đến 0,8837","",Đặng Thanh Huyền,Tô Gia Khánh
+K06,"Cân bằng dữ liệu không cải thiện năng lực phân biệt: M2A hơn M1 đúng 0,0002 AUROC",docs/06_MODEL_EVALUATION_TEMPLATE.md,"ΔAUROC = +0,0002; KTC chứa 0","0,6200",Tô Gia Khánh,Đặng Thanh Huyền
+K07,"Xác suất thô của M2A mất hiệu chuẩn: Brier cao hơn M1 0,1074",data/processed/pairwise_contrasts.csv,"KTC 95% 0,0943 đến 0,1202","<0,001",Đặng Thanh Huyền,Tô Gia Khánh
+K08,"Lợi ích ròng tại ngưỡng 0,15 của M2A thấp hơn M1 0,0482",data/processed/pairwise_contrasts.csv,"KTC 95% không chứa 0","<0,001",Tô Gia Khánh,Đặng Thanh Huyền
+K09,"Tại điểm vận hành tương ứng, M2A hơn M1 0,0045 độ chính xác cân bằng",data/processed/pairwise_contrasts.csv,"KTC 95% 0,0019 đến 0,0076","0,0180",Đặng Thanh Huyền,Tô Gia Khánh
+K10,"Sau khi trừ độ dịch tiên nghiệm, hiệu chuẩn của M3 không khác M1: Brier 0,0658 so với 0,0659",docs/06_MODEL_EVALUATION_TEMPLATE.md,"Chênh lệch -0,0001","0,5450",Tô Gia Khánh,Đặng Thanh Huyền
+K11,"Chín trong mười bảy khoảng tin cậy của hiệu số cặp chứa 0",data/processed/pairwise_contrasts.csv,"9/17","",Đặng Thanh Huyền,Tô Gia Khánh
+K12,"Bảy trong mười bảy hiệu số cặp còn ý nghĩa sau hiệu chỉnh Holm",data/processed/pairwise_contrasts.csv,"7/17 gồm D1 đến D3, E1 đến E3 và C1","",Tô Gia Khánh,Đặng Thanh Huyền
+K13,"Ở nhóm 60-69 tuổi mô hình không dùng được để phân tầng: AUROC 0,5879 và độ đặc hiệu 0,00%",docs/07_ETHICAL_REVIEW_TEMPLATE.md,"N = 173; 43 ca bệnh; 24,86%","",Đặng Thanh Huyền,Tô Gia Khánh
+K14,"SMOTE bản liên tục sinh ra 36 ca có giới tính lai trên 2.854 điểm nội suy",docs/05_STATISTICAL_ANALYSIS_PLAN.md,"36/2.854 = 1,26%","",Tô Gia Khánh,Đặng Thanh Huyền
+K15,"So sánh tại ngưỡng 0,50 với M1 là so sánh bù nhìn vì M1 có độ nhạy 0,00% tại ngưỡng này",docs/06_MODEL_EVALUATION_TEMPLATE.md,"TP = 0/71; BA = 0,50","",Đặng Thanh Huyền,Tô Gia Khánh

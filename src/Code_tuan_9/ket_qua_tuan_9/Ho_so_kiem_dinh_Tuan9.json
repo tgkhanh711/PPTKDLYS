@@ -1,0 +1,228 @@
+{
+  "tuan_bao_cao": "Báo cáo tiến độ tuần 9 (ước lượng bốn nhánh hồi quy logistic — cổng số 4)",
+  "hat_giong_ngau_nhien": 20261016,
+  "ma_bam_dau_vao": {
+    "train_chuan_hoa_goc_tuan8.csv": "e4208e43e6fc39903356494dbb406b66e7283c6b910308c1d025d6c67d7efd38",
+    "test_chuan_hoa_dong_bang_tuan8.csv": "709d5f9a1cbef99c9ea1fd1e3f30fa7a3286abe0594cd5647bf3342aa8475526",
+    "train_can_bang_tong_hop_tuan8.csv": "395adc2cd5a4af7e1e15c9e58817850b290552b542e6cca391055e23ad5ae841",
+    "train_can_bang_bao_toan_gioi_tinh_tuan8.csv": "c270bb4d5b52681ccdf8a447eb6ba7d3397b47a86812dbdfdb00ea591a124680"
+  },
+  "kiem_toan_dau_vao": {
+    "n_huan_luyen": 3426,
+    "n_kiem_tra": 856,
+    "n_benh_huan_luyen": 286,
+    "n_benh_kiem_tra": 71,
+    "prior_huan_luyen": 0.083479
+  },
+  "tai_lap_noi_suy": {
+    "so_diem_khop_1e-4_M2A": 2840,
+    "so_diem_khop_1e-4_M2B": 2840,
+    "chenh_lech_max_M2A": 0.38310027472782693,
+    "chenh_lech_max_M2B": 0.38310027472782693,
+    "so_diem_lech_qua_1e-3": 13,
+    "so_diem_noi_suy": 2854,
+    "so_cum_goc": 282
+  },
+  "so_diem_gioi_tinh_lai_M2A": 36,
+  "he_so_mo_hinh": {
+    "M1": {
+      "intercept_penalized": -3.6978429395009322,
+      "coef_penalized": {
+        "Z_Age": 1.4841650240034212,
+        "Male": 0.9081482894414946,
+        "Z_BMI": 0.15872257486584893
+      },
+      "intercept_glm": -3.7240528413507983,
+      "coef_glm": {
+        "Z_Age": 1.499362232877911,
+        "Male": 0.9274279261091051,
+        "Z_BMI": 0.16110378891713376
+      },
+      "se": {
+        "Z_Age": 0.10567168719076864,
+        "Male": 0.14033582732514452,
+        "Z_BMI": 0.06817137103774315
+      },
+      "se_const": 0.1552756332958895,
+      "n_rows": 3426,
+      "prior": 0.08347927612375948
+    },
+    "M2A": {
+      "intercept_penalized": -1.3608623298372655,
+      "coef_penalized": {
+        "Z_Age": 1.5155710034363383,
+        "Male": 0.9024174533138387,
+        "Z_BMI": 0.14003783009619505
+      },
+      "intercept_glm": -1.3650479231674968,
+      "coef_glm": {
+        "Z_Age": 1.5183239531247161,
+        "Male": 0.9065491689215672,
+        "Z_BMI": 0.1403894035593771
+      },
+      "se": {
+        "Z_Age": 0.1261259085707327,
+        "Male": 0.15551208950975984,
+        "Z_BMI": 0.07871315003742488
+      },
+      "se_const": 0.17576791749833465,
+      "n_rows": 6280,
+      "prior": 0.5
+    },
+    "M2B": {
+      "intercept_penalized": -1.389230160105785,
+      "coef_penalized": {
+        "Z_Age": 1.5199616133998957,
+        "Male": 0.94632272043468,
+        "Z_BMI": 0.13818502931792573
+      },
+      "intercept_glm": -1.3935876646580634,
+      "coef_glm": {
+        "Z_Age": 1.5227741027081783,
+        "Male": 0.9506923131521828,
+        "Z_BMI": 0.13853644763386297
+      },
+      "se": {
+        "Z_Age": 0.1317756264134403,
+        "Male": 0.15745879829107529,
+        "Z_BMI": 0.08316186902583096
+      },
+      "se_const": 0.17634527577031908,
+      "n_rows": 6280,
+      "prior": 0.5
+    },
+    "M3": {
+      "intercept_penalized": -1.2702530848871851,
+      "coef_penalized": {
+        "Z_Age": 1.4396735285740603,
+        "Male": 0.8715879476892191,
+        "Z_BMI": 0.13883965206158785
+      },
+      "intercept_glm": -1.2770969700988513,
+      "coef_glm": {
+        "Z_Age": 1.4441185015068962,
+        "Male": 0.8786385412874776,
+        "Z_BMI": 0.13946024227742385
+      },
+      "se": {
+        "Z_Age": 0.05798481672992936,
+        "Male": 0.08472168107067093,
+        "Z_BMI": 0.04304398593603975
+      },
+      "se_const": 0.08004126412280092,
+      "n_rows": 3426,
+      "prior": 0.08347927612375948
+    }
+  },
+  "chan_doan": {
+    "EPV": 95.3333,
+    "so_bien_coc": 286,
+    "so_bien": 3,
+    "VIF": {
+      "Z_Age": 1.0089,
+      "Male": 1.0067,
+      "Z_BMI": 1.0156
+    },
+    "box_tidwell_chi2": 2.7783,
+    "box_tidwell_p": 0.249284,
+    "tuong_tac_beta": 0.079,
+    "tuong_tac_se": 0.2027,
+    "tuong_tac_p": 0.697689
+  },
+  "nguong_noi_bo": {
+    "prior_huan_luyen": 0.083479,
+    "youden": 0.091683,
+    "youden_J": 0.570703,
+    "OOF_AUC_M1": 0.83174
+  },
+  "ket_qua_kiem_chung_cheo": [
+    {
+      "Cau_hinh": "M1 — ngưỡng mặc định 0,50",
+      "Ma_mo_hinh": "M1",
+      "Nguong": 0.5,
+      "AUC": 0.8317,
+      "Do_nhay": 0.0,
+      "Do_dac_hieu": 0.9997,
+      "Can_bang": 0.4998,
+      "Brier": 0.0659,
+      "TP": 0,
+      "FN": 286,
+      "FP": 1,
+      "TN": 3139
+    },
+    {
+      "Cau_hinh": "M1 — ngưỡng Bayes nội bộ 0.08348",
+      "Ma_mo_hinh": "M1",
+      "Nguong": 0.08348,
+      "AUC": 0.8317,
+      "Do_nhay": 0.8427,
+      "Do_dac_hieu": 0.7156,
+      "Can_bang": 0.7791,
+      "Brier": 0.0659,
+      "TP": 241,
+      "FN": 45,
+      "FP": 893,
+      "TN": 2247
+    },
+    {
+      "Cau_hinh": "M1 — ngưỡng Youden nội bộ 0.09168",
+      "Ma_mo_hinh": "M1",
+      "Nguong": 0.09168,
+      "AUC": 0.8317,
+      "Do_nhay": 0.8322,
+      "Do_dac_hieu": 0.7385,
+      "Can_bang": 0.7854,
+      "Brier": 0.0659,
+      "TP": 238,
+      "FN": 48,
+      "FP": 821,
+      "TN": 2319
+    },
+    {
+      "Cau_hinh": "M2A — ngưỡng mặc định 0,50",
+      "Ma_mo_hinh": "M2A",
+      "Nguong": 0.5,
+      "AUC": 0.832,
+      "Do_nhay": 0.8392,
+      "Do_dac_hieu": 0.7264,
+      "Can_bang": 0.7828,
+      "Brier": 0.1713,
+      "TP": 240,
+      "FN": 46,
+      "FP": 859,
+      "TN": 2281
+    },
+    {
+      "Cau_hinh": "M2B — ngưỡng mặc định 0,50",
+      "Ma_mo_hinh": "M2B",
+      "Nguong": 0.5,
+      "AUC": 0.8319,
+      "Do_nhay": 0.8322,
+      "Do_dac_hieu": 0.728,
+      "Can_bang": 0.7801,
+      "Brier": 0.171,
+      "TP": 238,
+      "FN": 48,
+      "FP": 854,
+      "TN": 2286
+    },
+    {
+      "Cau_hinh": "M3 — ngưỡng mặc định 0,50",
+      "Ma_mo_hinh": "M3",
+      "Nguong": 0.5,
+      "AUC": 0.8321,
+      "Do_nhay": 0.8357,
+      "Do_dac_hieu": 0.7201,
+      "Can_bang": 0.7779,
+      "Brier": 0.1735,
+      "TP": 239,
+      "FN": 47,
+      "FP": 879,
+      "TN": 2261
+    }
+  ],
+  "trong_so_lop": {
+    "w0": 0.545541,
+    "w1": 5.98951
+  }
+}

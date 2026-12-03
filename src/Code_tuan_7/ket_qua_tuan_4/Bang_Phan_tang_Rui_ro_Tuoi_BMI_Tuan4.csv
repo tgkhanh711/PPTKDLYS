@@ -1,0 +1,10 @@
+﻿Age_Group,BMI_Group,Tong_so,So_ca_benh,Ty_le_mac_pct
+1_Tre (20-39),1_Binh_thuong (<25),582,7,1.2
+1_Tre (20-39),2_Thua_can (25-30),499,8,1.6
+1_Tre (20-39),3_Beo_phi (>=30),634,8,1.26
+2_Trung_nien (40-59),1_Binh_thuong (<25),417,26,6.24
+2_Trung_nien (40-59),2_Thua_can (25-30),520,33,6.35
+2_Trung_nien (40-59),3_Beo_phi (>=30),761,58,7.62
+3_Cao_tuoi (60-69),1_Binh_thuong (<25),182,45,24.73
+3_Cao_tuoi (60-69),2_Thua_can (25-30),287,69,24.04
+3_Cao_tuoi (60-69),3_Beo_phi (>=30),377,98,25.99

@@ -1,0 +1,7 @@
+﻿Hang_muc,Gia_tri,Nguong,Ket_luan
+Số biến cố (ca bệnh) tập huấn luyện,286,—,Đủ lớn cho mô hình 3 biến
+Số biến dự báo,3,—,"Tuổi, giới tính, BMI"
+EPV (events per variable),95.33,≥ 10,"Vượt xa ngưỡng tối thiểu, không nguy cơ quá khớp do thiếu biến cố"
+VIF lớn nhất,1.0156,"< 2,5",Ba biến trực giao gần hoàn toàn
+"Kiểm định Box–Tidwell (χ², 2 bậc tự do)",2.7783,"p > 0,05",p = 0.2493 — không bác bỏ tuyến tính của lô-gít
+Số hạng tương tác Tuổi × Giới tính,β = +0.0790 (SE 0.2027),"p > 0,05",p = 0.6977 — không có bằng chứng tương tác

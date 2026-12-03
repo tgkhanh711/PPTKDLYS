@@ -1,0 +1,5 @@
+﻿Bien_so,Vai_tro,Nguon_uoc_luong,Tham_so_chinh,Tham_so_phu,Ap_dung_tap_huan_luyen,Ap_dung_tap_kiem_tra
+Chỉ số khối cơ thể (khâu điền khuyết),Điền khuyết giá trị thiếu,Chỉ tập huấn luyện (3.407 ca có giá trị),Trung vị = 28.70 kg/m²,Trung bình quan sát = 29.87 kg/m²; Độ lệch = 1.131,"Điền 19 bản ghi khuyết (0,55%)","Điền 4 bản ghi khuyết (0,47%)"
+Tuổi (năm),Chuẩn hóa điểm chuẩn liên tục,Chỉ tập huấn luyện (3.426 ca),Trung bình = 44.4364 năm,Độ lệch chuẩn = 14.1262 năm,"Trung bình = 0,0000; Độ lệch chuẩn = 1,0000",Trung bình = -0.0287; Độ lệch chuẩn = 1.0362
+Chỉ số khối cơ thể sau điền khuyết (kg/m²),Chuẩn hóa điểm chuẩn liên tục,Chỉ tập huấn luyện (3.426 ca),Trung bình = 29.8665 kg/m²,Độ lệch chuẩn = 7.2807 kg/m²,"Trung bình = 0,0000; Độ lệch chuẩn = 1,0000",Trung bình = -0.0824; Độ lệch chuẩn = 1.0004
+"Giới tính nam (1 = Nam, 0 = Nữ)",Giữ nguyên mã hóa nhị phân gốc,Không biến đổi tỷ lệ,Tỷ lệ nam tập huấn luyện = 47.52%,Bảo toàn ý nghĩa tỷ số chênh nam so với nữ,Giá trị thuộc {0; 1},Tỷ lệ nam tập kiểm tra = 49.18%

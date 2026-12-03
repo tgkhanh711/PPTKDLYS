@@ -1,0 +1,6 @@
+﻿Ma_kich_ban,Phuong_phap_xu_ly_mat_can_bang,Tong_co_mau_huan_luyen,So_ca_khong_benh,So_ca_suy_giam_thinh_luc,Ty_so_hai_lop_hieu_dung,So_ban_ghi_nhan_tao,Co_mau_hieu_dung_Kish,Dac_diem_phuong_phap
+Kịch bản 1 (Đối chứng gốc),"Giữ nguyên phân bố tự nhiên, trọng số đồng nhất bằng 1",3426,3140,286,"10,98 : 1",0,3426.0,"Bảo toàn xác suất tiên nghiệm thực tế nhưng dễ bỏ sót ca bệnh ở ngưỡng 0,50"
+Kịch bản 2A (Sinh mẫu tổng hợp liên tục),Nội suy tuyến tính năm láng giềng gần nhất trên ba biến,6280,3140,3140,"1,00 : 1",2854,6280.0,Cân bằng lớp 1:1 nhưng xuất hiện 36 điểm giới tính lai (1.26%)
+Kịch bản 2B (Sinh mẫu bảo toàn giới tính),Nội suy biến liên tục kết hợp biểu quyết đa số cho biến giới tính,6280,3140,3140,"1,00 : 1",2854,6280.0,Cân bằng lớp 1:1 và bảo toàn tuyệt đối miền giá trị nhị phân {0; 1} của giới tính
+Kịch bản 3 (Trọng số lớp nghịch đảo tần suất),Học nhạy chi phí trên dữ liệu thực (w0 = 0.5455; w1 = 5.9895),3426,3140,286,"1,00 : 1 (theo tổng trọng số 1.713 : 1.713)",0,1048.5,"Không tạo điểm nhân tạo, bảo toàn hoàn toàn hiệp phương sai thực nghiệm gốc"
+Nhánh độ nhạy (Trường hợp đầy đủ),Loại bỏ 19 ca khuyết chỉ số khối cơ thể ở tập huấn luyện và 4 ca ở tập kiểm tra,3407,3126,281,11.12 : 1,0,3407.0,Dùng ở tuần 11 để kiểm chứng việc điền trung vị không làm sai lệch kết luận
